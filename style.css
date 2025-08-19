@@ -52,8 +52,7 @@ button {
   font-weight: bold;
   color: rgb(107, 168, 218);
 }
-
-.action-button {
+git .action-button {
   height: 30px;
   width: 90px;
   border-radius: 5px;
